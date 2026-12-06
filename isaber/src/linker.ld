@@ -15,7 +15,7 @@ SECTIONS
     }
 
     /* Group read-only data, initialized writable data, and zero-initialized storage. */
-    .rodata : { *(.rodata .rodata.* .srodata .srodata.*) }
+    .rodata : {KEEP(*(.rodata.apps)) *(.rodata .rodata.* .srodata .srodata.*) }
     .data : { *(.data .data.* .sdata .sdata.*) }
     .bss : { *(.bss .bss.* .sbss .sbss.*) }
 }

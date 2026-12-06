@@ -1,5 +1,7 @@
     .section .text.entry, "ax"
+    # .globl  make _start visible to linker
     .globl _start
+    # .type marks the symbol as a function
     .type _start, @function
 _start:
     # - la sp, boot_stack_top loads the address of boot_stack_top
